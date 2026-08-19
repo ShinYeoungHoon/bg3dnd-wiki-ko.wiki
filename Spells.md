@@ -13,7 +13,7 @@
 | ![icon](icons/action/4_Readme_48/Spell_BloodBolt.png) | 피의 화살 | 사령술 | 소서러, 워락, 위저드 | 원거리 주문 공격. 사령 피해. 숙련 보너스만큼 임시 생명력을 준다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BloodBolt.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_BoomingBlade.png) | 폭음의 검 | 방출술 | 소서러, 워락, 위저드, 아티피서 | 근거리 공격. 적에게 공명을 걸어 이동할 때 추가 천둥 피해를 준다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BoomingBlade.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_BurstingSinew.png) | 폭발하는 힘 | 사령술 | 클레릭, 소서러, 위저드 | 근처 시체를 폭발시켜 주변 크리처를 꿰뚫는다. 민첩 내성. 관통 피해(레벨에 따라 증가) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BurstingSinew.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Necromancy_ChillTouch.png) | 한기의 손길 | 사령술 | 소서러, 워락, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ChillTouch.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Necromancy_ChillTouch.png) | 냉기 손길 | 사령술 | 소서러, 워락, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ChillTouch.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_DancingLights.png) | 춤추는 빛 | 환영술 | 바드, 소서러, 위저드, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DancingLights.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_EldritchBlast.png) | 섬뜩한 파동 | 방출술 | 워락 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_EldritchBlast.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_FingerGuns.png) | 손가락 총 | 방출술 | 바드, 소서러, 위저드, 아티피서 | 원거리 주문 공격. 역장 피해. 명중 시 무기 숙련술 늦추기를 적용 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FingerGuns.png) |
@@ -71,7 +71,7 @@
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_ColorSpray.png) | 오색 빛보라 | 환영술 | 바드, 소서러, 위저드 | 15ft 원뿔 범위에 건강 내성. 실패 시 다음 턴이 끝날 때까지 실명 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ColorSpray.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CommandHalt.png) | 명령 | 환혹술 | 바드, 클레릭, 팔라딘 | 5.5e 규칙에 따라 이제 언데드도 대상으로 지정할 수 있다. 아군 제한도 풀렸다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Command.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CompelledDuel.png) | 강제 결투 | 환혹술 | 팔라딘 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CompelledDuel.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Transmutation_CreateWater.png) | 물 생성/제거 | 변환술 | 클레릭, 드루이드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CreateDestroyWater.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Transmutation_CreateWater.png) | 물 생성 또는 제거 | 변환술 | 클레릭, 드루이드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CreateDestroyWater.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_CureWounds.png) | 상처 치료 | 방호술 | 바드, 클레릭, 드루이드, 팔라딘, 레인저, 아티피서 | 이제 2d8 + 주문시전 수정치만큼 HP를 회복한다(기존 1d8에서 상향) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CureWounds.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_DisguiseSelf.png) | 변장 | 환영술 | 바드, 소서러, 위저드, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DisguiseSelf.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_DissonantWhispers.png) | 불협화음의 속삭임 | 환혹술 | 바드 | 더 이상 겁에 질림을 적용하지 않는다. 실패 시 대상은 대신 시전자에게서 최대한 멀리 달아난다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DissonantWhispers.png) |
@@ -132,7 +132,7 @@
 | ![icon](icons/action/4_Readme_48/Spell_AganazzarsScorcher.png) | 아가나자르의 작열 | 방출술 | 소서러, 위저드 | 30ft 직선. 민첩 내성. 실패 시 3d8 화염 피해, 성공 시 절반. 지면에 불이 붙는다. 상위 시전: 2레벨 초과 슬롯 레벨마다 화염 +1d8 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AganazzarsScorcher.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Aid.png) | 지원 | 방호술 | 바드, 클레릭, 드루이드, 팔라딘, 레인저, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Aid.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneLock.png) | 비전 자물쇠 | 방호술 | 위저드, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ArcaneLock.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) | 비전의 활력 | 방호술 | 소서러, 위저드, 아티피서 | 보조 행동. 주문 슬롯을 소모하고 쓰지 않은 생명 주사위 2개를 굴린다(주사위 크기 선택: d6/d8/d10/d12). 굴림 값에 주문시전 능력 수정치를 더한 만큼 HP를 회복하며 그 생명 주사위는 소모된다. 상위 시전: 2레벨 초과 주문 슬롯 레벨마다 생명 주사위 1개 추가 | ❌ |
+| ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) | 비전의 활력 | 방호술 | 소서러, 위저드, 아티피서 | 보조 행동. 주문 슬롯을 소모하고 쓰지 않은 생명력 주사위 2개를 굴린다(주사위 크기 선택: d6/d8/d10/d12). 굴림 값에 주문시전 능력 수정치를 더한 만큼 HP를 회복하며 그 생명력 주사위는 소모된다. 상위 시전: 2레벨 초과 주문 슬롯 레벨마다 생명력 주사위 1개 추가 | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Barkskin.png) | 나무껍질 피부 | 변환술 | 드루이드, 레인저 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Barkskin.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Blindness.png) | 실명 | 변환술 | 바드, 클레릭, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blindness.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_Blur.png) | 잔상 | 환영술 | 소서러, 위저드, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blur.png) |
@@ -144,7 +144,7 @@
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Darkness.png) | 어둠 | 방출술 | 소서러, 워락, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Darkness.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Darkvision.png) | 암시야 | 변환술 | 드루이드, 소서러, 위저드, 레인저, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Darkvision.png) |
 | ![icon](icons/action/4_Readme_48/Spell_DazingBlast.png) | 기절의 파동 | 방출술 | 소서러, 워락, 위저드 | 건강 내성. 내성 결과와 무관하게 2d6 역장 피해. 실패 시 대상은 시전자의 다음 턴이 시작될 때까지 기절한다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DazingBlast.png) |
-| ![icon](icons/action/4_Readme_48/Spell_DeathArmor.png) | 죽음의 갑주 | 사령술 | 소서러, 위저드 | 크리처 하나를 검은 오라로 감싼다. 대상은 죽음 내성 굴림에 유리 보정을 얻는다. 턴당 1회, 근거리 공격으로 대상을 명중시킨 5ft 내 크리처는 2d4 사령 피해를 받는다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DeathArmor.png) |
+| ![icon](icons/action/4_Readme_48/Spell_DeathArmor.png) | 죽음의 갑주 | 사령술 | 소서러, 위저드 | 크리처 하나를 검은 오라로 감싼다. 대상은 사망 내성 굴림에 유리 보정을 얻는다. 턴당 1회, 근거리 공격으로 대상을 명중시킨 5ft 내 크리처는 2d4 사령 피해를 받는다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DeathArmor.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Divination_DetectThoughts.png) | 생각 탐지 | 예지술 | 바드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DetectThoughts.png) |
 | ![icon](icons/action/4_Readme_48/Spell_DragonsBreath.png) | 용의 숨결 | 변환술 | 소서러, 위저드, 아티피서 | 집중. 동의한 크리처를 건드리고 산성, 냉기, 화염, 번개, 독 중 하나를 고른다. 주문이 끝날 때까지 대상은 마법 행동으로 15ft 원뿔 범위에 숨결을 뿜어 민첩 내성 실패 시 선택한 유형의 3d6 피해, 성공 시 절반을 준다(상위 시전: 2레벨 초과 슬롯 레벨마다 +1d6) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DragonsBreath.png) |
 | ![icon](icons/action/4_Readme_48/ElminstersElusion.png) | 엘민스터의 회피 | 방호술 | 위저드 | 집중. 주문과 마법 효과에 대한 내성에 유리 보정. 주문 피해에 저항 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ElminstersElusion.png) |
@@ -228,13 +228,13 @@
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_RemoveCurse.png) | 저주 해제 | 방호술 | 클레릭, 워락, 위저드, 팔라딘 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_RemoveCurse.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Revivify.png) | 생환 | 사령술 | 클레릭, 드루이드, 팔라딘, 레인저, 아티피서 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Revivify.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SleetStorm.png) | 진눈깨비 폭풍 | 창조술 | 드루이드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SleetStorm.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Transmutation_Slow.png) | 늦추기 | 변환술 | 바드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Slow.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Transmutation_Slow.png) | 둔화 | 변환술 | 바드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Slow.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_SpeakWithDead.png) | 망자와 대화 | 사령술 | 바드, 클레릭, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpeakWithDead.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SpiritGuardians.png) | 영혼 수호자 | 창조술 | 클레릭 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpiritGuardians.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_StinkingCloud.png) | 악취 구름 | 창조술 | 바드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_StinkingCloud.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SummonFey.png) | 요정 소환 | 창조술 | 드루이드, 워락, 위저드, 레인저 | 여러 기질 선택지를 가진 요정 영혼을 소환한다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SummonFey.png) |
 | ![icon](icons/action/4_Readme_48/Spell_TidalWave.png) | 해일 | 창조술 | 드루이드, 소서러, 위저드 | 30x10x10 ft 범위에 물결이 내리치게 한다. 민첩 내성. 실패 시 4d8 타격 피해와 넘어짐, 성공 시 피해 절반. 불을 끄고 발화를 제거한다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TidalWave.png) |
-| ![icon](icons/action/4_Readme_48/Spell_TrollbloodInfusion.png) | 트롤피 주입 | 변환술 | 바드, 클레릭, 드루이드, 워락 | 크리처를 건드려 재생하는 트롤의 피를 주입한다. 대상은 자기 턴이 시작될 때마다 HP 5를 회복하고 죽음 내성 굴림에 유리 보정을 얻는다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TrollbloodInfusion.png) |
+| ![icon](icons/action/4_Readme_48/Spell_TrollbloodInfusion.png) | 트롤피 주입 | 변환술 | 바드, 클레릭, 드루이드, 워락 | 크리처를 건드려 재생하는 트롤의 피를 주입한다. 대상은 자기 턴이 시작될 때마다 HP 5를 회복하고 사망 내성 굴림에 유리 보정을 얻는다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TrollbloodInfusion.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_VampiricTouch.png) | 흡혈의 손길 | 사령술 | 소서러, 워락, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_VampiricTouch.png) |
 | ![icon](icons/action/4_Readme_48/Spell_VoidStrike.png) | 공허 일격 | 방출술 | 위저드 | 유리 보정이 붙은 원거리 주문 공격. 5d8 사령 피해를 주고 대상은 시전자의 다음 턴이 시작될 때까지 시전자에게 겁에 질린다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_VoidStrike.png) |
 
@@ -264,7 +264,7 @@
 | ![icon](icons/action/4_Readme_48/Spell_MurderOfCrows.png) | 까마귀 떼 | 창조술 | 드루이드, 소서러, 워락, 위저드 | 30ft 원뿔 범위에 까마귀 떼를 소환한다. 민첩 내성. 실패 시 5d6 역장 피해와 실명(성공 시 피해 절반). 실명한 크리처는 매 턴 내성을 다시 굴린다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_MurderOfCrows.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_PhantasmalKiller.png) | 환영 살해자 | 환영술 | 바드, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PhantasmalKiller.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Polymorph.png) | 변신 | 변환술 | 바드, 드루이드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Polymorph.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesResilientSphere.png) | 저항력의 구체 | 방호술 | 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ResilientSphere.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesResilientSphere.png) | 탄성 구체 | 방호술 | 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ResilientSphere.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) | 주문화염 폭풍 | 방출술 | 소서러, 위저드 | 반경 6m 범위. 건강 내성. 실패 시 4d10 광휘(성공 시 절반). 안에서 주문을 시전하려면 건강 내성이 필요하며 실패하면 주문이 낭비된다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpellfireStorm.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Stoneskin.png) | 바위 피부 | 변환술 | 드루이드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_StoneSkin.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_VitriolicSphere.png) | 산성 구체 | 방출술 | 소서러, 위저드 | 민첩 내성. 20ft 구체 범위에 10d4 산성. 실패 시 피해를 받고 다음 턴이 끝날 때 한 번 더 받는다. 성공 시 피해 절반 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_VitriolicSphere.png) |
@@ -317,12 +317,12 @@
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Disintegrate.png) | 분해 | 변환술 | 소서러, 위저드 | 내성에 성공한 크리처도 40 역장 피해를 받는다 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Disintegrate.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Eyebite_Asleep.png) | 깨무는 눈길 | 사령술 | 바드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Eyebite.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_FleshToStone.png) | 육신 석화 | 변환술 | 드루이드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FleshToStone.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesFreezingSphere_Launch.png) | 냉동 구체 | 방출술 | 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FreezingSphere.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesFreezingSphere_Launch.png) | 빙결 구체 | 방출술 | 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FreezingSphere.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_GlobeOfInvulnerability.png) | 무적의 구체 | 방호술 | 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_GlobeOfInvulnerability.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Harm.png) | 해악 | 사령술 | 클레릭 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Harm.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Heal.png) | 치유 | 방출술 | 클레릭, 드루이드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Heal.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_HeroesFeast.png) | 영웅의 연회 | 창조술 | 바드, 클레릭, 드루이드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HeroesFeast.png) |
-| ![icon](icons/action/4_Readme_48/Spell_OttosIrresistibleDance.png) | 거부할 수 없는 춤 | 환혹술 | 바드, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_IrresistibleDance.png) |
+| ![icon](icons/action/4_Readme_48/Spell_OttosIrresistibleDance.png) | 참을 수 없는 춤 | 환혹술 | 바드, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_IrresistibleDance.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | 이차원인 아군 | 창조술 | 클레릭 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PlanarAlly.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Sunbeam.png) | 햇살 | 방출술 | 클레릭, 드루이드, 소서러, 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Sunbeam.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_WallOfIce.png) | 얼음의 벽 | 방출술 | 위저드 |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WallOfIce.png) |

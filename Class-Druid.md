@@ -2,14 +2,14 @@
 
 하위 직업은 **레벨 3**에 선택하며, 어떤 자연의 힘에서 권능을 끌어오는지를 결정한다.
 
-- [용의 회합](Subclass-Druid-Circle-of-Dragons) — 용족 지식, 용의 형상, 향상된 용의 형상, 용족 마법
+- [용의 회합](Subclass-Druid-Circle-of-Dragons) — 용의 지식, 용의 형상, 향상된 용의 형상, 용의 마법
 - [꿈의 회합](Subclass-Druid-Circle-of-Dreams) — 여름 궁정의 향유, 달빛과 그림자의 화로, 숨겨진 길
 - [땅의 회합](Subclass-Druid-Circle-of-the-Land) — 땅의 회합 주문, 땅의 도움, 자연 회복, 자연의 결계
 - [달의 회합](Subclass-Druid-Circle-of-the-Moon) — 회합의 형상, 향상된 회합의 형상, 달빛 걸음
-- [바다의 회합](Subclass-Druid-Circle-of-the-Sea) — 바다의 회합 주문, 바다의 분노, 수생 친화, 폭풍 태생
+- [바다의 회합](Subclass-Druid-Circle-of-the-Sea) — 바다의 회합 주문, 바다의 분노, 수생의 친화력, 폭풍의 자손
 - [포자의 회합](Subclass-Druid-Circle-of-the-Spores) — 공생체, 곰팡이 감염, 분산 포자
 - [별의 회합](Subclass-Druid-Circle-of-the-Stars) — 별자리 형태, 우주의 징조, 반짝이는 별자리
-- [불굴의 회합](Subclass-Druid-Circle-of-the-Unbroken) — 향상된 마법 곤봉, 야생의 회복, 마법 곤봉 숙달, 전쟁 드루이드
+- [불굴의 회합](Subclass-Druid-Circle-of-the-Unbroken) — 향상된 마법 곤봉, 야생의 회복, 마법 곤봉 숙련, 전쟁 드루이드
 
 ## 드루이드 핵심 특성
 
@@ -20,7 +20,7 @@
 | **내성 굴림 숙련** | 지능, 지혜 |
 | **기술 숙련** | *2개 선택:* 비전, 동물 조련, 통찰, 의학, 자연, 포착, 종교, 생존 |
 | **무기 숙련** | 일반 무기 |
-| **갑옷 훈련** | 경갑, 방패 |
+| **방어구 훈련** | 경갑, 방패 |
 
 ## 직업 특성
 
