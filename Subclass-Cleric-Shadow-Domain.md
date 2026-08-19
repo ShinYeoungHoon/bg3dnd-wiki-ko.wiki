@@ -59,13 +59,7 @@
 
 레벨 3의 신성한 권능 선택지다. 행동으로 9미터(30피트) 안에 보이는 대상 하나를 지정해 그 그림자가 대상을 제자리에 붙들게 한다.
 
-```
-UseCosts: ActionPoint:1;ChannelDivinity:1
-TargetConditions: not Self() and not Dead()
-SpellProperties: ApplyStatus(SHADOW_GRASP,100,2)
-```
-
-**SHADOW_GRASP**는 2턴 동안 **구속** 상태를 부여한다:
+2턴 동안 **구속** 상태를 부여한다:
 - 대상의 이동 속도가 0이 된다
 - 대상을 향한 공격 굴림에 유리 보정이 붙는다
 - 대상의 공격 굴림에 불리 보정이 붙는다
@@ -81,11 +75,6 @@ SpellProperties: ApplyStatus(SHADOW_GRASP,100,2)
 
 레벨 6에는 보조 행동으로 그림자 속에 완전히 들어서는 법을 익힌다. 보조 행동으로 **10턴 동안 투명** 상태가 될 수 있다(전투 시간 기준 1분).
 
-```
-UseCosts: BonusActionPoint:1;FadeToBlack:1
-SpellFlags: Stealth;Invisible
-TargetConditions: Self() and not HasStatus('FAERIE_FIRE')
-```
 
 사용 횟수는 **지혜 수정치(최소 1)**와 같다. 이는 별도의 행동 자원 — **암전** — 으로 관리되며, 행동 자원 패널에 표시되고 긴 휴식으로 회복된다.
 

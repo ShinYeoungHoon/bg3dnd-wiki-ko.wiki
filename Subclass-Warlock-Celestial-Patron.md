@@ -49,11 +49,7 @@
 - 한 번 쓸 때 충전을 여러 회 소모해 치유량을 늘릴 수 있으며, 시전당 최대 6회까지다
 - 자신에게도 쓸 수 있다
 
-```
-ActionResource: HealingLight
-ReplenishType: Rest
-Starting charges: 4 (Level 3) +1 per level from Level 4
-```
+이 풀은 **1 + 워락 레벨**만큼의 d6를 담으며, 긴 휴식에 다시 찬다.
 
 치유의 빛은 행동이 아니라 보조 행동을 소모하며 레벨에 따라 계속 커진다. 레벨 12에는 휴식당 13d6만큼의 치유량을 필요한 대로 나눠 쓸 수 있다. 현재 충전 횟수는 자원 패널에 표시된다.
 
@@ -61,7 +57,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ### 광휘의 영혼
 
-`Celestial_6_RadiantSoul` — 광휘와 화염 주문의 피해에 **매력 보정치**를 더하고 **광휘 피해 저항**을 주는 패시브다. 치유 주문은 이 패시브의 강화를 받지 않는다 — 광휘/화염 피해 주문과 자신의 광휘 저항뿐이다.
+광휘와 화염 주문의 피해에 **매력 보정치**를 더하고 **광휘 피해 저항**을 주는 패시브다. 치유는 강화하지 않는다.
 
 신성한 불길, 유도 화살, 화염 벽 모두 이 추가 피해의 혜택을 받는다 — 매력은 이미 주 능력치이므로 능력치를 따로 더 투자할 필요가 없다.
 
@@ -69,14 +65,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ### 천족의 회복력
 
-`Celestial_10_CelestialResilience` — 행동으로 **짧은 휴식**당 1회 쓸 수 있다. **9미터** 이내의 모든 아군에게 `CELESTIAL_RESILIENCE` 상태를 적용한다.
-
-```
-Cooldown: OncePerShortRest
-AreaRadius: 9
-TargetConditions: Ally() and not Dead()
-SpellProperties: ApplyStatus(CELESTIAL_RESILIENCE,100,-1)
-```
+행동이며 **짧은 휴식**당 1회다. 자신과 9m 이내의 모든 아군이 **워락 레벨 + 매력 보정치**만큼의 임시 생명력을 얻는다.
 
 > *천족의 회복력은 근처 파티 전원을 행동 한 번으로 감싸는 광역 보호 버프다. 이 상태는 해제될 때까지 유지된다 — 시간 제한이 있는 효과가 아니다. 짧은 휴식으로 회복되므로 교전 사이마다 한 번씩 쓸 수 있어, 모든 전투에 앞서 믿고 준비해 둘 수 있다.*
 

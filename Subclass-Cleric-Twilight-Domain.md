@@ -40,12 +40,6 @@
 - **우수한 암시야** — 암시야가 24미터까지 늘어난다. 통상 종족 사거리의 두 배다.
 - **공유 가능** — 9미터(30피트) 내 아군에게 같은 암시야를 부여하는 행동이 열린다.
 
-```
-UseCosts: ActionPoint:1
-AreaRadius: 9
-TargetConditions: Ally();
-```
-
 공유한 암시야에는 지속 시간 제한이 없다 — 제거될 때까지 남는다. 아군 한 명당 한 번만 시전하면 되므로, 실제로는 어두운 지역에 들어가기 전 전투 밖에서 처리하는 일이다.
 
 > *24미터는 플레이어 캐릭터가 얻을 수 있는 가장 긴 암시야다. 암시야 종족이 없는 파티에 이것을 쥐여주는 것은 전투뿐 아니라 탐험에도 확실한 개선이다 — 위치를 드러내는 광원을 들고 다닐 필요가 없어진다.*
@@ -53,13 +47,6 @@ TargetConditions: Ally();
 ### 경계의 축복
 
 행동으로 크리쳐 하나를 접촉해 먼저 반응하도록 준비시킨다.
-
-```
-UseCosts: ActionPoint:1
-TargetRadius: 1.5
-TargetConditions: Ally();
-SpellProperties: ApplyStatus(VIGILANT_BLESSING,100,-1)
-```
 
 대상은 **다음 선제권 굴림에 +5 보너스**를 받는다. 효과는 고유하다 — 다른 대상에게 시전하면 축복이 옮겨가며, 이 특성을 다시 사용하면 혜택이 끝난다는 규칙과 맞아떨어진다. 전투가 끝나면 사라지므로 한 번에 한 전투에만 적용된다.
 
@@ -70,12 +57,6 @@ SpellProperties: ApplyStatus(VIGILANT_BLESSING,100,-1)
 ### 황혼의 성역 — 신성한 권능
 
 레벨 3의 신성한 권능 선택지다. 행동으로 성표를 들어 보이면 황혼의 구체가 자신에게서 퍼져 나간다.
-
-```
-UseCosts: ActionPoint:1;ChannelDivinity:1
-AreaRadius: 9
-SpellProperties: ApplyStatus(TWILIGHT_SANCTUARY_AURA,100,10)
-```
 
 구체는 **반경 9미터(30피트)**이고, 자신을 중심으로 하며, **함께 움직이고**, **10턴** 지속된다. 크리쳐가 그 안에서 턴을 마칠 때마다 그 크리쳐는:
 
@@ -93,12 +74,6 @@ SpellProperties: ApplyStatus(TWILIGHT_SANCTUARY_AURA,100,10)
 ### 밤의 발걸음
 
 레벨 6에는 보조 행동으로 몸을 공중에 띄울 수 있다 — 단 그림자에서만 가능하다.
-
-```
-UseCosts: BonusActionPoint:1;StepsOfNight:1
-RequirementConditions: not HasObscuredState(ObscuredState.Clear)
-SpellProperties: ApplyStatus(FLY,100,10)
-```
 
 **10턴 동안 이동 속도와 같은 비행 속도**를 얻는다. 이 행동은 **흐린 빛이나 어둠** 속에 서 있을 때만 쓸 수 있다 — 훤히 밝은 지형에서는 버튼이 비활성화되고, 주변 빛이 바뀌는 순간 다시 활성화된다.
 

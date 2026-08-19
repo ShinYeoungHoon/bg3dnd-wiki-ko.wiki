@@ -31,13 +31,7 @@
 
 레벨 3의 대표 특성이다 — 자동으로 발동하는 **대응 개입**이다:
 
-```
-Interrupt_DarkOnesBlessings
-Trigger: OnDeath (Nearby scope, 3 meters / 10 ft)
-Condition: Dead character is an enemy AND within range of observer
-Effect: ApplyStatus(OBSERVER_OBSERVER, DARK_ONES_BLESSING, 100, -1)
-Temporary HP: Charisma modifier + Warlock level
-```
+3m 안에서 적이 죽을 때마다 **매력 보정치 + 자신의 워락 레벨**과 같은 임시 생명력을 얻는다. 드는 비용이 없고 알아서 발동한다.
 
 
 > *어둠의 축복이 있으면 10피트 이내에서 죽는 적 하나하나가 자신을 더 단단하게 만든다. 약한 적이 여럿인 전투에서는 교전이 절반에 이르기도 전에 상당한 임시 HP가 쌓일 수 있다. 가까이서 싸울수록 더 많이 얻는다 — 마족 후원자는 뒤에 물러서기보다 싸움 한복판에 있고 싶어 하는 쪽이다.*

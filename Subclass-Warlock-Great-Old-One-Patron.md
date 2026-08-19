@@ -54,14 +54,7 @@
 
 ### 엔트로피 결계
 
-`EntropicWard` — 슬롯 레벨별 변형이 셋인 대응 개입기다:
-
-```
-Interrupt_EntropicWard   (base)
-Interrupt_EntropicWard_3 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:3
-Interrupt_EntropicWard_4 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:4
-Interrupt_EntropicWard_5 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:5
-```
+자체 충전으로 쓰는 무료 판본과 레벨 3, 4, 5의 계약 마법 슬롯을 소모하는 판본으로 제공되는 대응이다:
 
 - **발동 조건:** 생물이 자신에게 공격 굴림을 한다
 - **소모량:** 대응 + 워락 계약 마법 슬롯 1개(레벨 3, 4, 5)
@@ -70,28 +63,11 @@ Interrupt_EntropicWard_5 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:5
 
 어느 레벨의 슬롯을 써도 효과는 같으므로 쓸 수 있는 가장 낮은 것을 쓴다. 계약 마법 슬롯은 귀하므로, 도저히 맞아 줄 수 없는 공격을 위해 아껴 둘 가치가 있다.
 
-상시 특성은 네 가지 개입기를 한꺼번에 해금한다:
-
-```
-Boosts: UnlockInterrupt(Interrupt_EntropicWard);
-        UnlockInterrupt(Interrupt_EntropicWard_3);
-        UnlockInterrupt(Interrupt_EntropicWard_4);
-        UnlockInterrupt(Interrupt_EntropicWard_5);
-        ActionResource(Interrupt_EntropicWard_Charge,1,0)
-```
-
 ## 레벨 10 특성
 
 ### 생각의 방패
 
-`Thought_Shield_Psychic_Resistance` — 영구 상시 특성이다:
-
-```
-Boosts: Resistance(Psychic,Resistant);
-        RedirectDamage(1,,Psychic,true)
-```
-
-받는 정신 피해가 절반이 되고, 각 피해마다 1점이 공격자에게 되돌아간다. 정신 주문과 자연스럽게 맞물린다: 정신 피해가 되돌아오는 것을 크게 걱정하지 않고 전투를 정신 피해로 채울 수 있는 유일한 하위 직업이다.
+영구 상시 특성이다. 받는 정신 피해가 절반이 되고, 그 피해를 준 생물이 피해를 되돌려 받는다. 정신 주문과 자연스럽게 맞물린다: 정신 피해가 되돌아오는 것을 크게 걱정하지 않고 전투를 정신 피해로 채울 수 있는 유일한 하위 직업이다.
 
 ### 섬뜩한 주술
 
