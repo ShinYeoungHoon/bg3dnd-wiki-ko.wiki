@@ -1,0 +1,1 @@
+참고: 이 위키 문서는 AI가 생성한 것이라 항상 정확하지는 않다. 이 문서에서 잘못된 부분을 발견하면 Discussions의 [Wiki Report](https://github.com/Yoonmoonsik/bg3dnd/discussions/categories/wiki-report) 카테고리에 신고해 주기 바란다. 관리자가 검토해 수정한다.
